@@ -33,22 +33,6 @@ Ever wanted to render the entire commit graph of <a href="https://github.com/llv
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://www.youtube.com/watch?v=CaBJ4cIQWNk&amp;pp=0gcJCXYbAYcqIYzv">
-        <img src="https://img.youtube.com/vi/CaBJ4cIQWNk/maxresdefault.jpg" width="100%">
-      </a>
-      <br>
-    </td>
-    <td width="67%" valign="top">
-<a href="https://www.youtube.com/watch?v=CaBJ4cIQWNk&amp;pp=0gcJCXYbAYcqIYzv">Pay per Paper</a></br></br> A roguelike immersive sim about bureaucracy, documents, and surviving through paperwork. I’m sharing development progress in video form on YouTube, covering systems, prototypes, design decisions, and the process of turning a strange paper-based idea into a playable game.
-    </td>
-  </tr>
-</table>
-
-</br>
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
       <a href="https://www.youtube.com/watch?v=5gu0H1EidDo&amp;list=PLyvNPYZimwORnyFL906yZe-vIqDVu6itJ"><img width="1280" height="720" src="https://github.com/user-attachments/assets/30b4c040-fe43-42bf-ae16-a544af807e0d" /></a>
     </td>
     <td width="67%" valign="top">
